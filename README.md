@@ -54,10 +54,10 @@ RECIPIENT_PHONE="+91 88259 96299"
 ## Step 2 — Pair with your WhatsApp (one time)
 
 The sender connects to WhatsApp as a **linked device** on your account, exactly
-like WhatsApp Web. Pair it once:
+like WhatsApp Web. Pair it once (from inside the project folder):
 
 ```bash
-cd "/Users/vijayaraghavanraman/Code/whatsapp-daily-messages/node-sender"
+cd node-sender
 npm install
 npm run login
 ```
@@ -78,8 +78,9 @@ When it says "Linked successfully", you're done — the session is saved in
 
 ## Step 3 — Do a test send (recommended)
 
+From inside the project folder:
+
 ```bash
-cd "/Users/vijayaraghavanraman/Code/whatsapp-daily-messages"
 ./test_send.sh morning
 ```
 
@@ -132,10 +133,9 @@ You should see two lines ending in `whatsapp.morning` and `whatsapp.night`.
 
 ## Viewing the logs
 
-To see a history of what was sent and when:
+To see a history of what was sent and when (from inside the project folder):
 
 ```bash
-cd "/Users/vijayaraghavanraman/Code/whatsapp-daily-messages"
 cat logs/sent.log
 ```
 
@@ -186,10 +186,9 @@ sudo pmset -c sleep 0
 
 ## Uninstalling
 
-To stop the daily messages:
+To stop the daily messages (from inside the project folder):
 
 ```bash
-cd "/Users/vijayaraghavanraman/Code/whatsapp-daily-messages"
 ./uninstall.sh
 ```
 
