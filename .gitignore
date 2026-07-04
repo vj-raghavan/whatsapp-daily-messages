@@ -1,0 +1,15 @@
+# Your real settings — contains a real phone number (PII). Copy from
+# config.example.sh instead: cp config.example.sh config.sh
+config.sh
+
+# Runtime logs and state — these are generated automatically and are personal.
+logs/
+.state/
+
+# macOS noise
+.DS_Store
+
+# Node sender: dependencies, the WhatsApp session (SECRET — never commit), and QR
+node-sender/node_modules/
+node-sender/auth/
+node-sender/login-qr.png

@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>Label</key>
+	<string>__LABEL__</string>
+
+	<key>ProgramArguments</key>
+	<array>
+		<string>/bin/bash</string>
+		<string>__SCRIPT_PATH__</string>
+		<string>night</string>
+	</array>
+
+	<key>WorkingDirectory</key>
+	<string>__WORKDIR__</string>
+
+	<!-- Do not fire the moment it is loaded; only on the schedule below. -->
+	<key>RunAtLoad</key>
+	<false/>
+
+	<!-- Fire every day at the START of the night window. The send script
+	     then waits a random amount of time inside the window before sending. -->
+	<key>StartCalendarInterval</key>
+	<dict>
+		<key>Hour</key>
+		<integer>__HOUR__</integer>
+		<key>Minute</key>
+		<integer>__MINUTE__</integer>
+	</dict>
+
+	<key>StandardOutPath</key>
+	<string>__STDOUT__</string>
+	<key>StandardErrorPath</key>
+	<string>__STDERR__</string>
+</dict>
+</plist>

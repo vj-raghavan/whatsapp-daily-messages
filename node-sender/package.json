@@ -1,0 +1,17 @@
+{
+  "name": "whatsapp-daily-sender",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Headless WhatsApp sender (Baileys) for the daily-messages tool. Sends over the WhatsApp multi-device protocol as a linked device, so it works while the Mac is locked and the display is asleep.",
+  "main": "send.js",
+  "scripts": {
+    "login": "node login.js",
+    "send": "node send.js"
+  },
+  "dependencies": {
+    "@whiskeysockets/baileys": "^7.0.0-rc13",
+    "pino": "^10.3.1",
+    "qrcode": "^1.5.4",
+    "qrcode-terminal": "^0.12.0"
+  }
+}
